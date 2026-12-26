@@ -13,8 +13,7 @@ SVC -.logs.-> FB[FluentBit] --> LOKI[Loki]
 SVC -.traces.-> JAE[Jaeger]
 PROM --. GRAF[Grafana]
 LOKI --> GRAF
-GRAF --> |alert|
- SLACK[Slack]
+GRAF -->|alert| SLACK[Slack]
 ```
 ## What is where
 
