@@ -1,4 +1,4 @@
-# Capstone 2: Keep it Running 
+  # Capstone 2: Keep it Running 
 I deployed the Robot Shop microservice app on AKS and added monitoring, logging, tracing and an alert. I ran an incident drill and wrote it up
 
 ## Architecture
@@ -14,7 +14,7 @@ SVC -.traces.-> JAE[Jaeger]
 PROM --. GRAF[Grafana]
 LOKI --> GRAF
 GRAF --> |alert|
-SLACK[Slack]
+ SLACK[Slack]
 ```
 ## What is where
 
